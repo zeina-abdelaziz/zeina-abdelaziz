@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Zeina 👋
 
-<!--
-**zeina-abdelaziz/zeina-abdelaziz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & Data Science graduate from NewGiza University (2026), based in Cairo.
+I enjoy building end-to-end AI applications — from training models to the backends and apps that use them.
+Currently looking for a junior AI / ML engineer role.
 
-Here are some ideas to get you started:
+### 🔧 What I've built
+- **Shopsessed** — AI fashion finder: custom YOLOv8 detector, visual search with Fashion-CLIP, DINOv2 and FAISS, plus a FastAPI backend and Flutter app *(senior project)*
+- **[Movies Chatbot](https://github.com/zeina-abdelaziz/movies_chatbot)** — RAG chatbot using ChromaDB and the Gemini LLM
+- **[Chest X-Ray Classification](https://github.com/zeina-abdelaziz/disease_classification)** — ResNet18 vs EfficientNet-B0 on 100K+ X-ray images
+- **[Goodreads Big Data](https://github.com/zeina-abdelaziz/goodreads)** — automated PySpark and Hadoop pipeline that predicts book ratings
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧰 Tools
+Python · PyTorch · Hugging Face · LLMs & RAG · FAISS · ChromaDB · FastAPI · PostgreSQL · PySpark · Docker · Git
+
+### 📫 Contact
+[LinkedIn](https://linkedin.com/in/zeina-ayman-abdelaziz) · abdelaziz.zeina@gmail.com
